@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Chinmayee S.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Chinmayee<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-main">
+    <div class="page-title">
+      <p class="eyebrow">LET'S START A CONVERSATION</p>
+      <h1>Get in <span class="accent">Touch</span></h1>
+      <p>Have an opportunity, collaboration idea or question? Send me a message.</p>
+    </div>
+
+    <section class="contact-layout">
+      <aside class="contact-card contact-intro">
+        <span class="card-icon">✉️</span>
+        <h2>I'd love to hear from you.</h2>
+        <p>I'm interested in connecting with people, learning about opportunities and collaborating on meaningful technology projects.</p>
+        <div class="contact-method">
+          <span>Email</span>
+          <a href="mailto:chinmayees400@gmail.com">chinmayees400@gmail.com</a>
+        </div>
+        <div class="contact-method">
+          <span>Location</span>
+          <strong>Hassan, Karnataka, India</strong>
+        </div>
+        <p class="contact-small">Please don't include sensitive personal or financial information in your message.</p>
+      </aside>
+
+      <section class="contact-card">
+        <h2>Send a message</h2>
+        <p class="form-note">Fill in the details below to send me a message. I can review submissions privately in my Netlify dashboard.</p>
+        <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+        <form class="contact-form" name="portfolio-contact" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field" accept-charset="UTF-8">
+          <input type="hidden" name="form-name" value="portfolio-contact">
+          <p class="honeypot" aria-hidden="true"><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" type="text" name="name" placeholder="Enter your name" autocomplete="name" required maxlength="80">
+
+          <label for="visitor-email">Email address</label>
+          <input id="visitor-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required maxlength="120">
+
+          <label for="visitor-subject">Subject</label>
+          <input id="visitor-subject" type="text" name="subject" placeholder="What would you like to discuss?" required maxlength="120">
+
+          <label for="visitor-message">Message</label>
+          <textarea id="visitor-message" name="message" rows="6" placeholder="Write your message here..." required maxlength="3000"></textarea>
+
+          <button class="button primary" type="submit">Send message →</button>
+        </form>
+        <p class="form-footnote">Messages submitted here are stored privately in the site owner's Netlify dashboard under Forms → portfolio-contact. Visitors cannot see other people's submissions. You can also configure email notifications in Netlify.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© <span id="year"></span> Chinmayee S.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
